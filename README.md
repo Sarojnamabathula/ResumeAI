@@ -3,6 +3,8 @@
 ResumeAI is a production-grade, enterprise-ready AI Resume Parser & ATS Analyzer. Leveraging advanced Natural Language Processing (NLP), layout-aware Optical Character Recognition (OCR), and IBM watsonx.ai Granite models, the platform parses resumes, generates detailed ATS ratings, matches candidate profiles against Job Descriptions, ranks candidates, and generates mock interview question lists.
 
 ---
+Codtech Inter ID:- CT-3325
+---
 
 ## Key Features
 
